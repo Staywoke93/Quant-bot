@@ -19970,143 +19970,252 @@
           "price": 3644.800048828125,
           "score": 1,
           "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "EUR/USD",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.10715571188277817,
+          "resolved_at": "2026-12-25T07:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "GBP/USD",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.0588487447388264,
+          "resolved_at": "2026-12-25T09:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "USD/JPY",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": -0.04695200338288297,
+          "resolved_at": "2026-12-25T08:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "AUD/USD",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.1109435330060915,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "USD/CAD",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.02790446992857465,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "USD/CHF",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": -0.16347722752407812,
+          "resolved_at": "2026-12-25T07:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "NZD/USD",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.15117773904751441,
+          "resolved_at": "2026-12-25T12:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "BTC/USD",
+          "correct": false,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.4863792133750877,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "ETH/USD",
+          "correct": false,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 1.4434095994564133,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "SOL/USD",
+          "correct": true,
+          "created_at": "2026-12-25T02:54:30Z",
+          "realized_change_pct": 0.0,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "GBP/USD",
+          "correct": true,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": 0.09338268346814615,
+          "resolved_at": "2026-12-25T09:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "AUD/USD",
+          "correct": true,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": 0.11746167201409641,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "USD/CAD",
+          "correct": true,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": 0.020926892561812238,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "NZD/USD",
+          "correct": true,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": 0.1025781348771071,
+          "resolved_at": "2026-12-25T12:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "BTC/USD",
+          "correct": false,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": -0.3182567241596268,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "ETH/USD",
+          "correct": false,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": 0.6487593123253532,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "SOL/USD",
+          "correct": false,
+          "created_at": "2026-12-25T05:47:45Z",
+          "realized_change_pct": -0.5346756716265166,
+          "resolved_at": "2026-12-25T13:00:00Z",
+          "type": "forecast_result"
+        },
+        {
+          "action": "HOLD",
+          "asset": "EUR/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 1.0715816020965576,
+          "score": 2,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "GBP/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 1.2791650295257568,
+          "score": 2,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "USD/JPY",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 161.8000030517578,
+          "score": -1,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "AUD/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 0.6525711417198181,
+          "score": 2,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "USD/CAD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 1.4341000318527222,
+          "score": -1,
+          "type": "signal"
+        },
+        {
+          "action": "STRONG SELL",
+          "asset": "USD/CHF",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 0.8611000180244446,
+          "score": -3,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "NZD/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 0.5398985147476196,
+          "score": 2,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "BTC/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 49593.8984375,
+          "score": 1,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "ETH/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 1585.530029296875,
+          "score": 1,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "SOL/USD",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 61.38999938964844,
+          "score": 1,
+          "type": "signal"
+        },
+        {
+          "action": "HOLD",
+          "asset": "Gold (GC futures proxy)",
+          "created_at": "2026-12-25T13:33:16Z",
+          "price": 3644.800048828125,
+          "score": 1,
+          "type": "signal"
         }
       ]
     }
   },
   "forecasts": [
-    {
-      "action": "HOLD",
-      "asset": "NZD/USD",
-      "correct": false,
-      "created_at": "2026-12-15T16:25:15Z",
-      "entry_price": 0.5365095138549805,
-      "exit_price": 0.5347593426704407,
-      "expires_at": "2026-12-15T19:25:15Z",
-      "realized_change_pct": -0.32621438005158154,
-      "resolved": true,
-      "resolved_at": "2026-12-16T05:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "BTC/USD",
-      "correct": false,
-      "created_at": "2026-12-15T16:25:15Z",
-      "entry_price": 45101.9609375,
-      "exit_price": 44712.08984375,
-      "expires_at": "2026-12-15T19:25:15Z",
-      "realized_change_pct": -0.8644216030656904,
-      "resolved": true,
-      "resolved_at": "2026-12-16T05:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "ETH/USD",
-      "correct": false,
-      "created_at": "2026-12-15T16:25:15Z",
-      "entry_price": 1390.43994140625,
-      "exit_price": 1403.8399658203125,
-      "expires_at": "2026-12-15T19:25:15Z",
-      "realized_change_pct": 0.9637255098203124,
-      "resolved": true,
-      "resolved_at": "2026-12-16T05:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "SOL/USD",
-      "correct": false,
-      "created_at": "2026-12-15T16:25:15Z",
-      "entry_price": 55.529998779296875,
-      "exit_price": 55.77000045776367,
-      "expires_at": "2026-12-15T19:25:15Z",
-      "realized_change_pct": 0.43220184358490066,
-      "resolved": true,
-      "resolved_at": "2026-12-16T05:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "Gold (GC futures proxy)",
-      "correct": false,
-      "created_at": "2026-12-15T16:25:15Z",
-      "entry_price": 3716.89990234375,
-      "exit_price": 3707.39990234375,
-      "expires_at": "2026-12-15T19:25:15Z",
-      "realized_change_pct": -0.255589341913931,
-      "resolved": true,
-      "resolved_at": "2026-12-16T05:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "EUR/USD",
-      "correct": true,
-      "created_at": "2026-12-16T05:52:43Z",
-      "entry_price": 1.0742292404174805,
-      "exit_price": 1.0723860263824463,
-      "expires_at": "2026-12-16T08:52:43Z",
-      "realized_change_pct": -0.1715847945376936,
-      "resolved": true,
-      "resolved_at": "2026-12-16T10:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "GBP/USD",
-      "correct": true,
-      "created_at": "2026-12-16T05:52:43Z",
-      "entry_price": 1.281427025794983,
-      "exit_price": 1.2783310413360596,
-      "expires_at": "2026-12-16T08:52:43Z",
-      "realized_change_pct": -0.24160442979596075,
-      "resolved": true,
-      "resolved_at": "2026-12-16T10:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "USD/JPY",
-      "correct": true,
-      "created_at": "2026-12-16T05:52:43Z",
-      "entry_price": 161.9510040283203,
-      "exit_price": 162.07400512695312,
-      "expires_at": "2026-12-16T08:52:43Z",
-      "realized_change_pct": 0.07594957460794749,
-      "resolved": true,
-      "resolved_at": "2026-12-16T10:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "AUD/USD",
-      "correct": true,
-      "created_at": "2026-12-16T05:52:43Z",
-      "entry_price": 0.6419721245765686,
-      "exit_price": 0.6409845948219299,
-      "expires_at": "2026-12-16T08:52:43Z",
-      "realized_change_pct": -0.1538275131946043,
-      "resolved": true,
-      "resolved_at": "2026-12-16T10:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "USD/CAD",
-      "correct": true,
-      "created_at": "2026-12-16T05:52:43Z",
-      "entry_price": 1.444200038909912,
-      "exit_price": 1.4458999633789062,
-      "expires_at": "2026-12-16T08:52:43Z",
-      "realized_change_pct": 0.11770699509725535,
-      "resolved": true,
-      "resolved_at": "2026-12-16T10:00:00Z"
-    },
-    {
-      "action": "HOLD",
-      "asset": "USD/CHF",
-      "correct": true,
-      "created_at": "2026-12-16T05:52:43Z",
-      "entry_price": 0.8701500296592712,
-      "exit_price": 0.8709999918937683,
-      "expires_at": "2026-12-16T08:52:43Z",
-      "realized_change_pct": 0.09767996385978694,
-      "resolved": true,
-      "resolved_at": "2026-12-16T10:00:00Z"
-    },
     {
       "action": "HOLD",
       "asset": "NZD/USD",
@@ -25838,82 +25947,122 @@
     {
       "action": "HOLD",
       "asset": "EUR/USD",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 1.0704345703125,
+      "exit_price": 1.0715816020965576,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.10715571188277817,
+      "resolved": true,
+      "resolved_at": "2026-12-25T07:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "GBP/USD",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 1.2784126996994019,
+      "exit_price": 1.2791650295257568,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.0588487447388264,
+      "resolved": true,
+      "resolved_at": "2026-12-25T09:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "USD/JPY",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 161.87600708007812,
+      "exit_price": 161.8000030517578,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": -0.04695200338288297,
+      "resolved": true,
+      "resolved_at": "2026-12-25T08:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "AUD/USD",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 0.6518479585647583,
+      "exit_price": 0.6525711417198181,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.1109435330060915,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "USD/CAD",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 1.4336999654769897,
+      "exit_price": 1.4341000318527222,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.02790446992857465,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "USD/CHF",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 0.8625100255012512,
+      "exit_price": 0.8611000180244446,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": -0.16347722752407812,
+      "resolved": true,
+      "resolved_at": "2026-12-25T07:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "NZD/USD",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 0.5390835404396057,
+      "exit_price": 0.5398985147476196,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.15117773904751441,
+      "resolved": true,
+      "resolved_at": "2026-12-25T12:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "BTC/USD",
+      "correct": false,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 49353.8515625,
+      "exit_price": 49593.8984375,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.4863792133750877,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "ETH/USD",
+      "correct": false,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 1562.969970703125,
+      "exit_price": 1585.530029296875,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 1.4434095994564133,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "SOL/USD",
+      "correct": true,
       "created_at": "2026-12-25T02:54:30Z",
       "entry_price": 61.38999938964844,
+      "exit_price": 61.38999938964844,
       "expires_at": "2026-12-25T05:54:30Z",
-      "resolved": false
+      "realized_change_pct": 0.0,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "STRONG BUY",
@@ -25934,10 +26083,14 @@
     {
       "action": "HOLD",
       "asset": "GBP/USD",
+      "correct": true,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 1.277971625328064,
+      "exit_price": 1.2791650295257568,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": 0.09338268346814615,
+      "resolved": true,
+      "resolved_at": "2026-12-25T09:00:00Z"
     },
     {
       "action": "HOLD",
@@ -25950,18 +26103,26 @@
     {
       "action": "HOLD",
       "asset": "AUD/USD",
+      "correct": true,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 0.6518055200576782,
+      "exit_price": 0.6525711417198181,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": 0.11746167201409641,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "USD/CAD",
+      "correct": true,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 1.4337999820709229,
+      "exit_price": 1.4341000318527222,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": 0.020926892561812238,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
@@ -25974,34 +26135,50 @@
     {
       "action": "HOLD",
       "asset": "NZD/USD",
+      "correct": true,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 0.5393452644348145,
+      "exit_price": 0.5398985147476196,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": 0.1025781348771071,
+      "resolved": true,
+      "resolved_at": "2026-12-25T12:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "BTC/USD",
+      "correct": false,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 49752.23828125,
+      "exit_price": 49593.8984375,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": -0.3182567241596268,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "ETH/USD",
+      "correct": false,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 1575.31005859375,
+      "exit_price": 1585.530029296875,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": 0.6487593123253532,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
       "asset": "SOL/USD",
+      "correct": false,
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 61.720001220703125,
+      "exit_price": 61.38999938964844,
       "expires_at": "2026-12-25T08:47:45Z",
-      "resolved": false
+      "realized_change_pct": -0.5346756716265166,
+      "resolved": true,
+      "resolved_at": "2026-12-25T13:00:00Z"
     },
     {
       "action": "HOLD",
@@ -26009,6 +26186,94 @@
       "created_at": "2026-12-25T05:47:45Z",
       "entry_price": 3644.800048828125,
       "expires_at": "2026-12-25T08:47:45Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "EUR/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 1.0715816020965576,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "GBP/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 1.2791650295257568,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "USD/JPY",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 161.8000030517578,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "AUD/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 0.6525711417198181,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "USD/CAD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 1.4341000318527222,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "USD/CHF",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 0.8611000180244446,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "NZD/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 0.5398985147476196,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "STRONG BUY",
+      "asset": "BTC/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 49593.8984375,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "STRONG BUY",
+      "asset": "ETH/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 1585.530029296875,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "SOL/USD",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 61.38999938964844,
+      "expires_at": "2026-12-25T16:33:16Z",
+      "resolved": false
+    },
+    {
+      "action": "HOLD",
+      "asset": "Gold (GC futures proxy)",
+      "created_at": "2026-12-25T13:33:16Z",
+      "entry_price": 3644.800048828125,
+      "expires_at": "2026-12-25T16:33:16Z",
       "resolved": false
     }
   ],
